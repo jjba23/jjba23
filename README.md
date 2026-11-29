@@ -10,7 +10,7 @@
 
 ---
 
-I build **reliable, scalable backend systems** with **Kotlin**, **Spring**, Scala, Python, and Terraform. But when the working day is over, I return to my favourite playground: **Lisp and GNU Guile Scheme**.
+I build **reliable, scalable backend systems** with **Kotlin**, **Spring**, **Rust**, Scala, Python, and Terraform. But when the working day is over, I return to my favourite playground: **Lisp and GNU Guile Scheme**.
 
 I enjoy building things from the ground up. My personal projects include a language server, Lisp formatter/linter,  CI/CD orchestrator, a CMS, a project management platform, a web crawler, a programming language toolkit, a Wayland dock, and even my GNU/Linux system configuration.
 
