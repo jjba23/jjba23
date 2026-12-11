@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### λ Backend Engineer by Day · Lisp Wizard by Night
+### Senior DevOps Engineer · λ Lisp Wizard by Night
 
 🌐 [jointhefreeworld.org](https://jointhefreeworld.org/) · 📍 Netherlands · 🏢 Royal Ahold Delhaize
 
